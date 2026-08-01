@@ -1,6 +1,6 @@
-# Outdo
+# Doodle
 
-Outdo is a focused, AI-assisted daily task planner built with Expo and React Native. Instead of filling out task forms, a person can **offload a thought** in plain language, such as “remind me to send the proposal tomorrow” or “mark the grocery run complete.” The app interprets the request, updates the local task list, and shows what it did.
+Doodle is a focused, AI-assisted daily task planner built with Expo and React Native. Instead of filling out task forms, a person can **offload a thought** in plain language, such as “remind me to send the proposal tomorrow” or “mark the grocery run complete.” The app interprets the request, updates the local task list, and shows what it did.
 
 ## What it does
 
